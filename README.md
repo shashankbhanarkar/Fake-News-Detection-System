@@ -1,7 +1,7 @@
 # Verifai - AI-Powered Content Verification Platform 🔍
 
 <div align="center">
-  <img src="/public/Thumbnail.png" alt="Verifai Thumbnail" width="400" />
+  <img src="/public/Thumbnail 1.png" alt="Verifai Thumbnail" width="400" />
   <p align="center">
     <strong>Combat misinformation with advanced AI-powered content verification</strong>
   </p>
@@ -17,7 +17,7 @@
   - Readability scoring
 
 - 🔍 **Comprehensive Verification**
-  - Cross-reference with trusted sources
+  - Cross-reference with trusted news sources
   - Citation analysis and validation
   - Timeline consistency checking
   - Source credibility scoring
@@ -108,10 +108,18 @@
 
 ## 🚀 Getting Started
 
+### Prerequisites
+- Node.js 18+ and npm 9+
+- Google Gemini API key
+- Serper API key (for live search)
+- Firebase project
+
+### Installation
+
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/panduthegang/Fake-News-Detection-System.git
-cd verifai
+git clone https://github.com/panduthegang/Verifai_News_Detection-System.git
+cd Verifai_News_Detection-System
 ```
 
 2. **Install Dependencies**
@@ -130,6 +138,7 @@ VITE_FIREBASE_STORAGE_BUCKET=your_storage_bucket
 VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
 VITE_FIREBASE_APP_ID=your_app_id
 VITE_FIREBASE_MEASUREMENT_ID=your_measurement_id
+VITE_SERPER_API_KEY=your_serper_api_key
 ```
 
 4. **Start Development Server**
@@ -148,7 +157,7 @@ We welcome contributions! Please follow these steps:
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+3. Commit your changes (`git commit -m 'Add AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
@@ -160,11 +169,12 @@ We welcome contributions! Please follow these steps:
 
 ## 📬 Contact
 
-- Website: [verifai.vercel.app](https://verifai-by-harsh-pooja.vercel.app/)
-- Email: panduthegang@gmail.com
+- Website: [verifai.vercel.app](https://verifai-by-house-stark.vercel.app/)
+- Demo: [Demo.Video](https://drive.google.com/file/d/14XwGXCwGZjVRcW3kfR0l4hYdfHrxs7XI/view)
+- Email: panduthegang@gmail.com, saurabhpatel4589@gmail.com
 
 ---
 
 <div align="center">
-  <p>Built with ❤️ by the AI Guardians Team</p>
+  <p>Built with ❤️ by House Stark</p>
 </div>
