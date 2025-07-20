@@ -8,6 +8,8 @@ import {
   deleteDoc, // Function to delete a document
   doc, // Function to reference a specific Firestore document
   getDocs, // Function to fetch documents from a query or collection
+  startAfter, // Function for pagination - start after a document
+  DocumentSnapshot, // Type for document snapshots
 } from 'firebase/firestore';
 import { db } from './firebase'; // Import the Firestore database instance configured in firebase.js
 import { HistoricalAnalysis } from '@/utils/types'; // Type definition for historical analysis data
@@ -31,25 +33,57 @@ export const saveAnalysis = async (userId: string, analysis: HistoricalAnalysis)
   }
 };
 
-// Fetch the user's recent analysis history from Firestore
-export const getAnalysisHistory = async (userId: string): Promise<HistoricalAnalysis[]> => {
+// Fetch the user's analysis history from Firestore with pagination support
+export const getAnalysisHistory = async (
+  userId: string, 
+  pageSize: number = 10, 
+  lastDoc?: DocumentSnapshot
+): Promise<{ analyses: HistoricalAnalysis[], lastDocument: DocumentSnapshot | null, hasMore: boolean }> => {
   try {
     // Reference the user's history subcollection in Firestore
     const userHistoryRef = collection(db, 'users', userId, 'history');
-    // Create a query to fetch the 10 most recent history entries, sorted by timestamp in descending order
-    const q = query(
+    
+    // Create a query with pagination support
+    let q = query(
       userHistoryRef,
       orderBy('timestamp', 'desc'),
-      limit(10)
+      limit(pageSize + 1) // Fetch one extra to check if there are more
     );
+    
+    // If we have a last document, start after it for pagination
+    if (lastDoc) {
+      q = query(
+        userHistoryRef,
+        orderBy('timestamp', 'desc'),
+        startAfter(lastDoc),
+        limit(pageSize + 1)
+      );
+    }
     
     // Execute the query and get the resulting documents
     const snapshot = await getDocs(q);
+    const docs = snapshot.docs;
+    
+    // Check if there are more documents
+    const hasMore = docs.length > pageSize;
+    
+    // Get the actual results (excluding the extra one used for hasMore check)
+    const resultDocs = hasMore ? docs.slice(0, pageSize) : docs;
+    
     // Map the documents to HistoricalAnalysis objects, including the document ID
-    return snapshot.docs.map(doc => ({
+    const analyses = resultDocs.map(doc => ({
       id: doc.id,
       ...doc.data()
     } as HistoricalAnalysis));
+    
+    // Get the last document for next pagination
+    const lastDocument = resultDocs.length > 0 ? resultDocs[resultDocs.length - 1] : null;
+    
+    return {
+      analyses,
+      lastDocument,
+      hasMore
+    };
   } catch (error) {
     // Log the error and rethrow it for the caller to handle
     console.error('Error fetching analysis history:', error);

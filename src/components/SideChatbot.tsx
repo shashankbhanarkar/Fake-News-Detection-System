@@ -53,25 +53,33 @@ Verifai Team Details:
 
 1. Harsh Rathod (Team Lead and Developer): Leads the Verifai project with expertise in full-stack development, architecting frontend and backend systems for seamless integration and robust performance.
 2. Pooja Purohit (Machine Learning Engineer): Designs and trains AI models for credibility scoring and misinformation detection, ensuring accurate and reliable analysis.
-`,
+3. Saurabh Patel (Data Scientist and Developer): Specializes in deploying AI models and integrating modern web technologies with scalable cloud infrastructure to support the platform's intelligence and performance.
+4. Saachi Desai (UI/UX Designer): Crafts intuitive and engaging interfaces, combining visual aesthetics with user-centered design to enhance the overall product experience.
+  `,
   hi: `
 Verifai टीम विवरण:
 
-1. हर्ष राठोड (टीम लीड और डेवलपर): पूर्ण-स्टैक विकास में विशेषज्ञता के साथ Verifai परियोजना का नेतृत्व करते हैं, फ्रंटएंड और बैकएंड सिस्टम को डिज़ाइन करते हैं ताकि निर्बाध एकीकरण और मजबूत प्रदर्शन सुनिश्चित हो।
+1. हर्ष राठोड (टीम लीड और डेवलपर): फुल-स्टैक डेवलपमेंट में विशेषज्ञता के साथ Verifai प्रोजेक्ट का नेतृत्व करते हैं, फ्रंटएंड और बैकएंड सिस्टम को डिज़ाइन करते हैं ताकि निर्बाध एकीकरण और मजबूत प्रदर्शन सुनिश्चित हो सके।
 2. पूजा पुरोहित (मशीन लर्निंग इंजीनियर): विश्वसनीयता स्कोरिंग और गलत सूचना पहचान के लिए AI मॉडल डिज़ाइन और प्रशिक्षित करती हैं, जिससे सटीक और विश्वसनीय विश्लेषण सुनिश्चित होता है।
-`,
+3. सौरभ पटेल (डेटा साइंटिस्ट और डेवलपर): AI मॉडल को डिप्लॉय करने और आधुनिक वेब तकनीकों को स्केलेबल क्लाउड इंफ्रास्ट्रक्चर के साथ एकीकृत करने में विशेषज्ञ, जिससे प्लेटफ़ॉर्म की बुद्धिमत्ता और परफॉर्मेंस को समर्थन मिलता है।
+4. साची देसाई (UI/UX डिज़ाइनर): आकर्षक और सहज इंटरफेस तैयार करती हैं, जो विज़ुअल सौंदर्यशास्त्र को यूजर-सेंट्रिक डिज़ाइन के साथ जोड़कर प्रोडक्ट अनुभव को बेहतर बनाती हैं।
+  `,
   gu: `
 Verifai ટીમ વિગતો:
 
-1. હર્ષ રાઠોડ (ટીમ લીડ અને ડેવલપર): ફુલ-સ્ટેક ડેવલપમેન્ટમાં નિપુણતા સાથે Verifai પ્રોજેક્ટનું નેતૃત્વ કરે છે, ફ્રન્ટએન્ડ અને બેકએન્ડ સિસ્ટમ્સનું નિર્માણ કરે છે જેથી સીમલેસ એકીકરણ અને મજબૂત કામગીરી સુનિશ્ચિત થાય.
-2. પૂજા પુરોહિત (મશીન લર્નિંગ એન્જિનિયર): વિશ્વસનીયતા સ્કોરિંગ અને ખોટી માહિતી શોધ માટે AI મોડેલો ડિઝાઇન અને તાલીમ આપે છે, જે સચોટ અને વિશ્વસનીય વિશ્લેષણની ખાતરી આપે છે.
-`,
+1. હર્ષ રાઠોડ (ટીમ લીડ અને ડેવલપર): ફુલ-સ્ટેક ડેવલપમેન્ટમાં નિપુણતા સાથે Verifai પ્રોજેક્ટનું નેતૃત્વ કરે છે, ફ્રન્ટએન્ડ અને બેકએન્ડ સિસ્ટમ્સનું આર્કિટેક્ચર બનાવે છે જેથી સીમલેસ એકીકરણ અને મજબૂત કામગીરી સુનિશ્ચિત થાય.
+2. પૂજા પુરોહિત (મશીન લર્નિંગ એન્જિનિયર): વિશ્વસનીયતા સ્કોરિંગ અને ખોટી માહિતી શોધ માટે AI મોડેલો ડિઝાઇન કરે છે અને ટ્રેન આપે છે, જેથી ચોકસાઇ અને વિશ્વસનીય વિશ્લેષણ મળે.
+3. સૌરભ પટેલ (ડેટા સાયન્ટિસ્ટ અને ડેવલપર): AI મોડેલો ડિપ્લોય કરવા અને આધુનિક વેબ ટેક્નોલોજીનું સ્કેલેબલ ક્લાઉડ ઈન્ફ્રાસ્ટ્રકચર સાથે સંકલન કરવા માં નિપુણ છે, જેથી પ્લેટફોર્મની બુદ્ધિ અને કામગીરી વધે.
+4. સાચી દેસાઈ (UI/UX ડિઝાઇનર): વિઝ્યુલ આકર્ષકતા અને યૂઝર-સેન્ટ્રિક ડિઝાઇન સાથે ઇન્ટરફેસ ડિઝાઇન કરે છે, જે ઉત્પાદનનો અનુભવ સુધારે છે.
+  `,
   mr: `
 Verifai टीम तपशील:
 
-1. हर्ष राठोड (टीम लीड आणि डेव्हलपर): फुल-स्टॅक डेव्हलपमेंटमध्ये तज्ञतेसह Verifai प्रकल्पाचे नेतृत्व करतात, फ्रंटएंड आणि बॅकएंड सिस्टम्स डिझाइन करतात ज्यामुळे अखंड एकीकरण आणि मजबूत कामगिरी सुनिश्चित होते.
-2. पूजा पुरोहित (मशीन लर्निंग इंजिनिअर): विश्वासार्हता स्कोअरिंग आणि चुकीच्या माहिती शोधण्यासाठी AI मॉडेल्स डिझाइन आणि प्रशिक्षित करतात, ज्यामुळे अचूक आणि विश्वासार्ह विश्लेषण सुनिश्चित होते.
-`
+1. हर्ष राठोड (टीम लीड आणि डेव्हलपर): फुल-स्टॅक डेव्हलपमेंटमध्ये तज्ज्ञतेसह Verifai प्रकल्पाचे नेतृत्व करतात, फ्रंटएंड आणि बॅकएंड सिस्टम्स डिझाइन करतात जे अखंड एकत्रीकरण आणि उत्कृष्ट कार्यप्रदर्शन सुनिश्चित करतात.
+2. पूजा पुरोहित (मशीन लर्निंग इंजिनिअर): विश्वासार्हता स्कोअरिंग आणि चुकीच्या माहितीच्या शोधासाठी AI मॉडेल्स डिझाइन व प्रशिक्षण देतात, जे अचूक व विश्वासार्ह विश्लेषण सुनिश्चित करतात.
+3. सौरभ पटेल (डेटा सायंटिस्ट आणि डेव्हलपर): AI मॉडेल्सची अंमलबजावणी आणि आधुनिक वेब तंत्रज्ञानाचे स्केलेबल क्लाउड इन्फ्रास्ट्रक्चरशी एकत्रीकरण करण्यात तज्ज्ञ, जे प्लॅटफॉर्मच्या कामगिरीस मदत करते.
+4. साची देसाई (UI/UX डिझायनर): यूजर-सेंट्रिक डिझाइन व दृश्य सौंदर्यशास्त्र यांचा समावेश असलेल्या आकर्षक आणि सहज इंटरफेस तयार करतात, ज्यामुळे एकूणच उत्पादनाचा अनुभव वाढतो.
+  `
 };
 
 // Fake news spread information with translations
@@ -356,6 +364,10 @@ Team Members:
   Contact: harsh@verifai.ai
 - Pooja Purohit (Machine Learning Engineer): Designs and trains AI models for credibility scoring and misinformation detection.
   Contact: pooja@verifai.ai
+- Saurabh Patel (Data Scientist and Developer): Specializes in deploying AI models and integrating modern web technologies with scalable cloud infrastructure.
+  Contact: saurabh@verifai.ai
+- Saachi Desai (UI/UX Designer): Crafts engaging user experiences and intuitive interfaces to enhance product usability and design appeal.
+  Contact: saachi@verifai.ai
 
 Key Features:
 - Smart Analysis: Advanced AI algorithms detect patterns and analyze content credibility in seconds
