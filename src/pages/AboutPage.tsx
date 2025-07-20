@@ -31,9 +31,9 @@ const teamMembers: TeamMember[] = [
     image: '/Harsh.jpg',
     bio: 'Leads the Verifai project with expertise in full-stack development, architecting frontend and backend systems.',
     social: {
-      linkedin: 'https://linkedin.com',
+      linkedin: 'https://www.linkedin.com/in/harsh-rathod-2591b0292/',
       github: 'https://github.com/panduthegang',
-      email: 'mailto:harsh@verifai.ai'
+      email: 'mailto:panduthegang@gmail.com'
     }
   },
   {
@@ -42,9 +42,9 @@ const teamMembers: TeamMember[] = [
     image: '/Saurabh.jpg', 
     bio: 'Ensures data quality and generates insightful reports.',
     social: {
-      linkedin: 'https://linkedin.com',
+      linkedin: 'https://www.linkedin.com/in/saurabh-patel-8b0526249/',
       github: 'https://github.com/18-saurabh',
-      email: 'mailto:saurabh@verifai.ai'
+      email: 'mailto:saurabh4589@gmail.com'
     }
   }
 ];
