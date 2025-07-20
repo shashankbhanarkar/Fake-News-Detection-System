@@ -37,17 +37,6 @@ const teamMembers: TeamMember[] = [
     }
   },
   {
-    name: 'Pooja Purohit',
-    role: 'Machine Learning Engineer',
-    image: '/Pooja.jpg',
-    bio: 'Designs and trains AI models for credibility scoring and misinformation detection.',
-    social: {
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com/ailuropix',
-      email: 'mailto:pooja@verifai.ai'
-    }
-  },
-  {
     name: 'Saurabh Patel',
     role: 'Data Analyst',
     image: '/Saurabh.jpg', 
@@ -56,17 +45,6 @@ const teamMembers: TeamMember[] = [
       linkedin: 'https://linkedin.com',
       github: 'https://github.com/18-saurabh',
       email: 'mailto:saurabh@verifai.ai'
-    }
-  },
-  {
-    name: 'Saachi Desai',
-    role: 'UI/UX Designer',
-    image: '/Saachi.jpg', 
-    bio: 'Crafts intuitive and responsive interfaces.',
-    social: {
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com/SaachiDesai',
-      email: 'mailto:saachi@verifai.ai'
     }
   }
 ];
@@ -238,10 +216,11 @@ export const AboutPage: React.FC = () => {
                   ))}
                 </motion.div>
               </motion.div>
-              <h1 className="text-4xl sm:text-5xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-primary to-primary/60">
-                Empowering Truth in the Digital Age 
-              </h1>
-              <p className="text-lg sm:text-xl text-muted-foreground mb-8">
+              <h1 className="text-4xl sm:text-5xl font-bold mb-6 text-foreground bg-clip-text text-transparent bg-gradient-to-r from-primary via-primary/80 to-primary/60">
+  Empowering Truth in the Digital Age
+</h1>
+
+              <p className="text-lg sm:text-xl text-muted-foreground mb-8 ">
                 Using advanced AI technology to combat misinformation and help people make informed decisions.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
@@ -328,7 +307,8 @@ export const AboutPage: React.FC = () => {
               </p>
             </motion.div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="flex justify-center">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
               {teamMembers.map((member, index) => (
                 <motion.div
                   key={index}
@@ -380,6 +360,7 @@ export const AboutPage: React.FC = () => {
                   </div>
                 </motion.div>
               ))}
+              </div>
             </div>
           </div>
         </section>
