@@ -47,6 +47,7 @@ import { UserNav } from '@/components/UserNav';
 import { useAuth } from '@/components/AuthProvider';
 import {Tooltip} from '@/components/Tooltip';
 import { saveAnalysis, getAnalysisHistory, deleteAnalysis } from '@/lib/firestore';
+import { DocumentSnapshot } from 'firebase/firestore';
 
 // Define props interface for the HomePage component
 interface HomePageProps {
@@ -73,6 +74,12 @@ export const HomePage: React.FC<HomePageProps> = ({ showLanding = true }) => {
   const [sparkles, setSparkles] = useState([]);
   const [isListening, setIsListening] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  
+  // Pagination state for history
+  const [historyLoading, setHistoryLoading] = useState(false);
+  const [hasMoreHistory, setHasMoreHistory] = useState(false);
+  const [lastHistoryDoc, setLastHistoryDoc] = useState<DocumentSnapshot | null>(null);
+  
   const navigate = useNavigate();
 
   // Effect to handle initial page setup and load user history
@@ -86,19 +93,46 @@ export const HomePage: React.FC<HomePageProps> = ({ showLanding = true }) => {
 
     // Load analysis history for authenticated user
     if (user) {
-      loadHistory();
+      loadHistory(true); // true indicates initial load
     }
   }, [user]);
 
-  // Function to fetch analysis history from Firestore
-  const loadHistory = async () => {
+  // Function to fetch analysis history from Firestore with pagination
+  const loadHistory = async (isInitialLoad: boolean = false) => {
     if (!user || !user.uid) return;
+    
+    setHistoryLoading(true);
     try {
-      const userHistory = await getAnalysisHistory(user.uid);
-      setHistory(userHistory);
+      const pageSize = 10;
+      const lastDoc = isInitialLoad ? undefined : lastHistoryDoc;
+      
+      const { analyses, lastDocument, hasMore } = await getAnalysisHistory(
+        user.uid, 
+        pageSize, 
+        lastDoc || undefined
+      );
+      
+      if (isInitialLoad) {
+        setHistory(analyses);
+      } else {
+        setHistory(prev => [...prev, ...analyses]);
+      }
+      
+      setLastHistoryDoc(lastDocument);
+      setHasMoreHistory(hasMore);
+      setErrorMessage(null);
     } catch (error) {
       console.error('Error loading history:', error);
       setErrorMessage('Failed to load history. Please try again.');
+    } finally {
+      setHistoryLoading(false);
+    }
+  };
+
+  // Handler to load more history items
+  const handleLoadMoreHistory = () => {
+    if (!historyLoading && hasMoreHistory) {
+      loadHistory(false);
     }
   };
 
@@ -221,7 +255,8 @@ export const HomePage: React.FC<HomePageProps> = ({ showLanding = true }) => {
       };
       
       await saveAnalysis(user.uid, newAnalysis);
-      await loadHistory();
+      // Reload history to get the latest analysis
+      await loadHistory(true);
     } catch (error) {
       console.error('Analysis failed:', error);
       setErrorMessage('Analysis failed. Please try again.');
@@ -296,14 +331,12 @@ export const HomePage: React.FC<HomePageProps> = ({ showLanding = true }) => {
       console.log(`Attempting to delete analysis with ID: ${id} for user: ${user.uid}`);
       await deleteAnalysis(user.uid, id);
       console.log(`Firestore deletion successful for ID: ${id}`);
-      // Only update UI after successful Firestore deletion
-      setHistory(prevHistory => prevHistory.filter(item => item.id !== id));
-      setErrorMessage(null); // Clear any previous error
+      // Reload history after deletion
+      await loadHistory(true);
+      setErrorMessage(null);
     } catch (error) {
       console.error('Error deleting analysis:', error);
       setErrorMessage('Failed to delete analysis from Firestore. Please try again.');
-      // Revert UI if deletion fails (optional, depending on UX preference)
-      await loadHistory(); // Reload history to sync with Firestore
     }
   };
 
@@ -317,7 +350,7 @@ export const HomePage: React.FC<HomePageProps> = ({ showLanding = true }) => {
       
       <div className="fixed inset-0 bg-[radial-gradient(100%_100%_at_50%_0%,#ffffff_0%,rgba(255,255,255,0)_100%)] dark:bg-[radial-gradient(100%_100%_at_50%_0%,rgba(30,41,59,0.5)_0%,rgba(30,41,59,0)_100%)]" />
       
-      <div className="fixed inset-0" />
+      <div className="fixed inset-0"/>
       
       {/* Sparkle effect layer */}
       <div className="fixed inset-0 pointer-events-none z-10">
@@ -502,6 +535,9 @@ export const HomePage: React.FC<HomePageProps> = ({ showLanding = true }) => {
                           history={history}
                           onSelect={handleHistorySelect}
                           onDelete={handleHistoryDelete}
+                          onLoadMore={handleLoadMoreHistory}
+                          hasMore={hasMoreHistory}
+                          loading={historyLoading}
                         />
                       </motion.div>
                     )}
