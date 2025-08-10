@@ -48,7 +48,7 @@ const teamMembers: TeamMember[] = [
     }
   },
   {
-    name: 'Rudrapal Singh',
+    name: 'Rudrapratap Singh',
     role: 'Data Analyst',
     image: '/Rudra.jpg', 
     bio: 'Ensures data quality and generates insightful reports.',
