@@ -1,10 +1,9 @@
 import React, { useState } from 'react';
 import QRCode from 'qrcode';
-import { FileDown, Share2, Badge, Check, Copy, FileText } from 'lucide-react';
+import { Share2, Badge, Check, Copy, FileText } from 'lucide-react';
 import { Button } from './ui/button';
 import { AnalysisResult } from '@/utils/types';
-import * as htmlToImage from 'html-to-image';
-import { Document, Packer, Paragraph, TextRun, HeadingLevel, AlignmentType, ExternalHyperlink, ImageRun } from 'docx';
+import { Document, Packer, Paragraph, TextRun, HeadingLevel, AlignmentType, ImageRun } from 'docx';
 import { saveAs } from 'file-saver';
 import { useTranslation } from 'react-i18next';
 
@@ -17,7 +16,7 @@ interface ReportGeneratorProps {
 export const ReportGenerator: React.FC<ReportGeneratorProps> = ({ result, text, imageUrl }) => {
   const [copied, setCopied] = useState(false);
   const canShare = typeof navigator.share !== 'undefined' && window.isSecureContext;
-  const { t, i18n } = useTranslation();
+  const { i18n } = useTranslation();
 
   const generateQRCode = async (data: string): Promise<string> => {
     try {
@@ -30,8 +29,8 @@ export const ReportGenerator: React.FC<ReportGeneratorProps> = ({ result, text, 
           light: '#ffffff',
         },
       });
-    } catch (err) {
-      console.error('QR Code generation failed:', err);
+    } catch {
+      console.error('QR Code generation failed');
       return '';
     }
   };
@@ -45,7 +44,7 @@ export const ReportGenerator: React.FC<ReportGeneratorProps> = ({ result, text, 
         warnings: result.warnings,
         suggestions: result.suggestions,
       };
-      const qrCode = await generateQRCode(JSON.stringify(verificationData));
+      // const qrCode = await generateQRCode(JSON.stringify(verificationData));
 
       // Create document sections
       const sections = [{

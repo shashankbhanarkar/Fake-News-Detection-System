@@ -7,7 +7,8 @@ import {
   signOut as firebaseSignOut, // Function to sign out the current user
   onAuthStateChanged, // Listener for authentication state changes
   User, // Type for Firebase user object
-  updateProfile // Function to update user profile information (e.g., display name)
+  updateProfile, // Function to update user profile information (e.g., display name)
+  FirebaseError // Type for Firebase errors
 } from 'firebase/auth';
 import { auth } from './firebase'; // Import the Firebase auth instance configured in firebase.js
 
@@ -22,9 +23,10 @@ export const signUp = async (email: string, password: string, username: string) 
     });
     // Return the newly created user object
     return userCredential.user;
-  } catch (error: any) {
+  } catch (error: unknown) {
     // Handle errors by throwing a new Error with the Firebase error message
-    throw new Error(error.message);
+    const firebaseError = error as FirebaseError;
+    throw new Error(firebaseError.message);
   }
 };
 
@@ -35,9 +37,10 @@ export const signIn = async (email: string, password: string) => {
     const userCredential = await signInWithEmailAndPassword(auth, email, password);
     // Return the signed-in user object
     return userCredential.user;
-  } catch (error: any) {
+  } catch (error: unknown) {
     // Handle errors by throwing a new Error with the Firebase error message
-    throw new Error(error.message);
+    const firebaseError = error as FirebaseError;
+    throw new Error(firebaseError.message);
   }
 };
 
@@ -50,9 +53,10 @@ export const signInWithGoogle = async () => {
     const userCredential = await signInWithPopup(auth, provider);
     // Return the signed-in user object
     return userCredential.user;
-  } catch (error: any) {
+  } catch (error: unknown) {
     // Handle errors by throwing a new Error with the Firebase error message
-    throw new Error(error.message);
+    const firebaseError = error as FirebaseError;
+    throw new Error(firebaseError.message);
   }
 };
 
@@ -61,9 +65,10 @@ export const signOut = async () => {
   try {
     // Sign out the user using Firebase auth
     await firebaseSignOut(auth);
-  } catch (error: any) {
+  } catch (error: unknown) {
     // Handle errors by throwing a new Error with the Firebase error message
-    throw new Error(error.message);
+    const firebaseError = error as FirebaseError;
+    throw new Error(firebaseError.message);
   }
 };
 

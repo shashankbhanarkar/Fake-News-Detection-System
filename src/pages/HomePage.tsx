@@ -1,6 +1,6 @@
 // Import necessary dependencies from React and external libraries
 import React, { useState, useEffect } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
@@ -20,9 +20,7 @@ import {
   ArrowLeft, 
   Camera, 
   Newspaper,
-  Brain,
-  MessageCircle,
-  BarChart2
+  MessageCircle
 } from 'lucide-react';
 import { analyzeText } from '@/utils/newsAnalyzer';
 import { AnalysisResult, HistoricalAnalysis } from '@/utils/types';
@@ -42,7 +40,6 @@ import { ReportGenerator } from '@/components/ReportGenerator';
 import { MobileSidebar } from '@/components/MobileSidebar';
 import { VoiceInput } from '@/components/VoiceInput';
 import { LandingPage } from './LandingPage';
-import { Particles } from '@/components/Particles';
 import { UserNav } from '@/components/UserNav';
 import { useAuth } from '@/components/AuthProvider';
 import {Tooltip} from '@/components/Tooltip';

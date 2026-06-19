@@ -1,5 +1,5 @@
 import React from 'react';
-import { BarChart2, Clock, Hash, KeyRound, Type } from 'lucide-react';
+import { Clock, Hash, KeyRound, Type } from 'lucide-react';
 import { ContentStatistics } from '@/utils/types';
 
 interface ContentStatsProps {

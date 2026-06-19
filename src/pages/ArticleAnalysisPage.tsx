@@ -8,15 +8,12 @@ import {
   AlertTriangle, 
   Loader2, 
   Sparkles, 
-  Zap,
   ArrowLeft,
   Info,
   History,
-  FileText,
   Camera,
   Scan,
   Eye,
-  Languages,
   CheckCircle,
   BookOpen,
   Share2,
@@ -33,7 +30,6 @@ import { AnalysisResult } from '@/utils/types';
 import { ContentStats } from '@/components/ContentStats';
 import { SourceDetails } from '@/components/SourceDetails';
 import { ReportGenerator } from '@/components/ReportGenerator';
-import { HistoryPanel } from '@/components/HistoryPanel';
 import { Link } from 'react-router-dom';
 import { ArticleAnalysisSkeleton } from '@/components/ArticleAnalysisSkeleton';
 import { AnimatedCredibilityMeter } from '@/components/AnimatedCredibilityMeter';

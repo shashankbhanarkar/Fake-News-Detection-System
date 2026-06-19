@@ -26,47 +26,47 @@ interface Feature {
 
 const teamMembers: TeamMember[] = [
   {
-    name: 'Harsh Rathod',
+    name: 'Jonathan',
     role: 'Team Lead and Developer',
-    image: '/Harsh.jpg',
+    image: '',
     bio: 'Leads the Verifai project with expertise in full-stack development, architecting frontend and backend systems.',
     social: {
       linkedin: 'https://linkedin.com',
-      github: 'https://github.com/panduthegang',
-      email: 'mailto:harsh@verifai.ai'
+      github: 'https://github.com',
+      email: 'mailto:deep@verifai.ai'
     }
   },
   {
-    name: 'Rishi Singh',
+    name: 'Jhon Doe',
     role: 'Machine Learning Engineer',
-    image: '/Rishi.jpg',
+    image: '/Rhi.jpg',
     bio: 'Designs and trains AI models for credibility scoring and misinformation detection.',
     social: {
       linkedin: 'https://linkedin.com',
-      github: 'https://github.com/ailuropix',
-      email: 'mailto:pooja@verifai.ai'
+      github: 'https://github.com',
+      email: 'mailto:deep@verifai.ai'
     }
   },
   {
-    name: 'Rudrapratap Singh',
+    name: 'Your Name',
     role: 'Data Analyst',
-    image: '/Rudra.jpg', 
+    image: '/Rra.jpg', 
     bio: 'Ensures data quality and generates insightful reports.',
     social: {
       linkedin: 'https://linkedin.com',
-      github: 'https://github.com/18-saurabh',
-      email: 'mailto:saurabh@verifai.ai'
+      github: 'https://github.com',
+      email: 'mailto:sadee@verifai.ai'
     }
   },
   {
-    name: 'Durvesh Shelar',
+    name: 'Your Name',
     role: 'UI/UX Designer',
-    image: '/Durvesh.jpg', 
+    image: '/Dush.jpg', 
     bio: 'Crafts intuitive and responsive interfaces.',
     social: {
       linkedin: 'https://linkedin.com',
-      github: 'https://github.com/SaachiDesai',
-      email: 'mailto:saachi@verifai.ai'
+      github: 'https://github.com',
+      email: 'mailto:sai@verifai.ai'
     }
   }
 ];

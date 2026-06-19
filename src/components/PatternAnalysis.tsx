@@ -53,8 +53,8 @@ export const PatternAnalysis: React.FC<PatternAnalysisProps> = ({ analyses }) =>
       commonKeywords: Array.from(commonKeywords),
       credibilityTrend,
       commonWarnings: Object.entries(commonWarnings)
-        .filter(([_, count]) => count > 1)
-        .sort(([_, a], [__, b]) => b - a)
+        .filter(([, count]) => count > 1)
+        .sort(([, a], [, b]) => b - a)
     };
   }, [analyses]);
 

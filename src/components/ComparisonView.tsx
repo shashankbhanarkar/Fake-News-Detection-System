@@ -8,10 +8,9 @@ import { jsPDF } from 'jspdf';
 
 interface ComparisonViewProps {
   results: AnalysisResult[];
-  texts: string[];
 }
 
-export const ComparisonView: React.FC<ComparisonViewProps> = ({ results, texts }) => {
+export const ComparisonView: React.FC<ComparisonViewProps> = ({ results }) => {
   const exportToPDF = async () => {
     const element = document.getElementById('comparison-view');
     if (!element) return;

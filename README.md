@@ -60,23 +60,6 @@
   - Save and bookmark articles
   - Trending topics analysis
 
-## 📱 UI/UX Design
-
-### Dashboard
-![Dashboard Design](/public/dashboard.png)
-*Intuitive dashboard for content analysis*
-
-### Article Analysis
-![Article Analysis Design](/public/article-analysis.png)
-*Comprehensive article analysis interface*
-
-### News Feed
-![News Feed Design](/public/news-page.png)
-*Real-time news monitoring and analysis*
-
-### Community
-![Community Design](/public/community-feed.png)
-*Social features for collaborative verification*
 
 ## Architecture Diagram
 
@@ -116,11 +99,7 @@
 
 ### Installation
 
-1. **Clone the Repository**
-```bash
-git clone https://github.com/panduthegang/Verifai_News_Detection-System.git
-cd Verifai_News_Detection-System
-```
+
 
 2. **Install Dependencies**
 ```bash
@@ -139,6 +118,8 @@ VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
 VITE_FIREBASE_APP_ID=your_app_id
 VITE_FIREBASE_MEASUREMENT_ID=your_measurement_id
 VITE_SERPER_API_KEY=your_serper_api_key
+
+After setup of the env variable you have to set up the rules and indexes in the firebase database console.
 ```
 
 4. **Start Development Server**
@@ -153,13 +134,7 @@ npm run build
 
 ## 🤝 Contributing
 
-We welcome contributions! Please follow these steps:
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 🙏 Acknowledgments
 
@@ -167,14 +142,9 @@ We welcome contributions! Please follow these steps:
 - The React and Vite communities
 - Open source libraries and tools used in this project
 
-## 📬 Contact
-
-- Website: [verifai.vercel.app](https://verifai-by-house-stark.vercel.app/)
-- Demo: [Demo.Video](https://drive.google.com/file/d/14XwGXCwGZjVRcW3kfR0l4hYdfHrxs7XI/view)
-- Email: panduthegang@gmail.com, saurabhpatel4589@gmail.com
 
 ---
 
 <div align="center">
-  <p>Built with ❤️ by House Stark</p>
+  <p>Built with ❤️ by SuPrazo Tech</p>
 </div>

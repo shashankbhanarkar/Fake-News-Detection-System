@@ -1,5 +1,5 @@
 import React from 'react';
-import { BarChart2, Brain, FileText, AlertTriangle, Camera, Share2, BookOpen } from 'lucide-react';
+import { Brain, FileText, AlertTriangle, Camera, Share2, BookOpen } from 'lucide-react';
 import { AnalysisResult } from '@/utils/types';
 
 interface AdvancedAnalysisProps {

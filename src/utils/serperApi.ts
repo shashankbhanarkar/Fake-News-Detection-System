@@ -1,4 +1,4 @@
-interface SerperOrganicResult {
+export interface SerperOrganicResult {
   title: string;
   link: string;
   snippet: string;

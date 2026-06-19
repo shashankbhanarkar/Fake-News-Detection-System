@@ -3,20 +3,11 @@ import { useTranslation } from 'react-i18next';
 import { 
   AlertTriangle, 
   Brain, 
-  Share2, 
-  BookOpen, 
-  Search, 
   FileText, 
-  Link2, 
   Shield, 
-  Eye, 
-  MessageSquare, 
   BarChart2, 
   Clock,
-  CheckCircle,
-  AlertCircle,
-  ExternalLink,
-  Sparkles
+  CheckCircle
 } from 'lucide-react';
 
 export const EducationalResources = () => {
